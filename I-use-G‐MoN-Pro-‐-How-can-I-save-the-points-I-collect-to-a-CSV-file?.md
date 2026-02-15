@@ -1,0 +1,1 @@
+Use the record function of the app to collect data points. Each time you start a new recording session, a new CSV file will be created with the collected data points. The CSV file will be updated with new data points as you collect them.
