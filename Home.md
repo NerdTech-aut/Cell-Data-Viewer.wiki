@@ -14,4 +14,3 @@ In the following, some common questions will be answered:
 
 ## Further information
 * [What information gets stored on my device by this web tool?](https://github.com/NerdTech-aut/Cell-Data-Viewer/wiki/wiki/What-information-gets-stored-on-my-device-by-this-web-tool%3F)
-* 
