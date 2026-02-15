@@ -1,5 +1,3 @@
-# Welcome to the Cell-Data-Viewer wiki! 
-
 In the following, some common questions will be answered:
 
 * How can I save the points I collect to a CSV file?
