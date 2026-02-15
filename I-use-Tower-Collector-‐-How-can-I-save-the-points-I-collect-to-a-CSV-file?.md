@@ -1,0 +1,1 @@
+Use the record function of the app to collect data points.
