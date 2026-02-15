@@ -1,0 +1,13 @@
+The CSV files can be found in the following folder: Internal Storage -> Android -> data -> de.carknue.gmonpro -> files
+
+> [!IMPORTANT]
+> Please note that if you use the web tool directly on an Android device the **CSV files can't be opened directly from this folder via the file picker**. This limitation is due to the security aspect that apps shouldn't be able to access storage regions of other apps. The only exception is the build in Android Files application (com.google.android.documentsui) when it's opened from the launcher (home screen & app menu) or via an activity launcher. This should not be confused with the [Files by Google](https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.files) application or any other manufacturer provided files application. With this Android Files application, it's possible to copy the CSV files in the above mentioned folder to another folder like Downloads, Documents or any other folder outside of the Android folder. Then the CSV files can be opened from the web tool via the file picker. If your Android device doesn't have a shortcut to the Android Files application by default it is possible to add one either via the [Files shortcut app](https://play.google.com/store/apps/details?id=com.marc.files) from [Marc apps & software](https://marc-apps.nl/) / [Marc-JB](https://github.com/Marc-JB) (easy option) or via an activity launcher app such as [Activity Launcher](https://play.google.com/store/apps/details?id=de.szalkowski.activitylauncher) by [Adam M. Szalkowski](https://github.com/butzist) and add a shortcut to the com.android.documentsui.files.FilesActivity activity to the home screen (advanced option).
+> 
+> An additional path for G-MoN Pro is that you can find the CSV files in the app by following these steps: 
+> 1. Open the three dot menu in the top right corner of the app
+> 2. In the three dots menu select the "File Manager" option.
+> 3. In the file manager you can see, select and share the CSV files to other apps and devices. For example you can share them to a network/cloud storage location.
+> 
+> You might be able to open the CSV files from a network/cloud storage location via the file picker on your Android device depending on the app you use for the network/cloud storage location.
+> 
+> If you want to use the web tool on a computer you can connect your Android device via a USB cable to access the CSV files. Alternatively, you can share the CSV files to a computer from the G-MoN Pro application or the Android Files application described above.
