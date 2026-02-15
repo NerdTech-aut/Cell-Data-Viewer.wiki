@@ -1,4 +1,4 @@
-# Welcome to the Cell-Data-Viewer wiki!
+# Welcome to the Cell Data Viewer wiki!
 
 In the following, some common questions will be answered:
 
